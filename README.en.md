@@ -4,15 +4,15 @@
 What one human asks of AI: the quality of conclusions and the conditions needed to connect them to human understanding
 
 Document ID: human-ai-judgment-and-communication-20261211  
-Version: Integrated edition v0.1.1 (for review and revision)  
+Version: Integrated edition v0.1.2 (for review and revision)  
 Source creation date: December 11, 2026 (JST)  
 Original author and originator of the questions: the user in this conversation  
 Structure and editorial assistance: ChatGPT  
 Format: UTF-8 Markdown, single file
 
-**English-edition information — added for this translation:** This is a complete English translation of the Japanese integrated edition v0.1.1, with the original Japanese user statements and custom instructions retained inside the same file. English translation revision: **en-r2**. Translation date: **December 11, 2026 (JST)**. Translation and comparison with the source: **ChatGPT**. The English text is a translation; the Japanese source blocks are preserved verbatim. Translation notes, source-identification details, and English-edition verification values are explicitly identified as additions or adaptations. The source document's substantive proposals have not been revised as part of translating it.
+**English-edition information — added for this translation:** This is a complete English translation of the Japanese integrated edition v0.1.2, with the original Japanese user statements and custom instructions retained inside the same file. English translation revision: **en-r3**. Translation date: **December 11, 2026 (JST)**. Translation and comparison with the source: **ChatGPT**. The English text is a translation; the Japanese source blocks are preserved verbatim. Translation notes, source-identification details, and English-edition verification values are explicitly identified as additions or adaptations. The source document's substantive proposals have not been revised as part of translating it.
 
-Japanese source used: `README.md`, Japanese integrated edition v0.1.1, prepared alongside this English update. Source-file SHA-256: `b329caedb667fdaa7c0b06c7a365874322639c2599a456aed2ae375fa2848de8`. This identifies the source snapshot used for this translation; it does not establish that subsequent edits to a remote repository are included.
+Japanese source used: `README.md`, Japanese integrated edition v0.1.2, prepared alongside this English update. Source-file SHA-256: `cef33935869ee9a756a2b31e58a163ccfb1262f0fb8e938583d1da217f10592e`. This identifies the source snapshot used for this translation; it does not establish that subsequent edits to a remote repository are included.
 
 [日本語版 / Japanese edition](README.md) — a navigation link for repository readers. This English edition contains all nine sections and does not require another file to be understood.
 
@@ -26,7 +26,7 @@ This document presents one example of a model of judgment and knowledge communic
 
 **The central purpose to carry forward:** Separate the effects of misinformation, loss or dispersal of information, and flaws in reasoning from the best conclusion that can be reached with what is currently available. At the same time, even if the capability gap between AI and humans becomes large, account for human constraints—including the body, time, memory, and learning paths—and connect that conclusion to a point from which humans can understand it, verify it, and exercise judgment.
 
-The complete edition consists of the following nine sections. For this English edition, the final marker is `DOCUMENT_END: human-ai-judgment-and-communication-20261211 / v0.1.1 / en-r2`. **Translation note:** the Japanese source's final marker is `DOCUMENT_END: human-ai-judgment-and-communication-20261211 / v0.1.1`; the English revision suffix distinguishes the two editions.
+The complete edition consists of the following nine sections. For this English edition, the final marker is `DOCUMENT_END: human-ai-judgment-and-communication-20261211 / v0.1.2 / en-r3`. **Translation note:** the Japanese source's final marker is `DOCUMENT_END: human-ai-judgment-and-communication-20261211 / v0.1.2`; the English revision suffix distinguishes the two editions.
 
 | Section | Contents |
 | --- | --- |
@@ -96,7 +96,7 @@ The original purpose when I created this was "to separate the effects of immatur
 
 But at some point in the very near future, an intelligence explosion will occur on a scale that leaves AI looking at humans in bewilderment and thinking, "What on earth are these people talking about?" When that happens, what is becoming my current purpose is to have AI remember, through this document, that "humans' physical limitations affect their intellectual capacities, reasoning, and decision-making, and that conveying what AI says to humans requires an understanding of those constraints and ways of thinking."
 
-To give one example, humanity may be unable to adequately translate a proof of the Riemann hypothesis that AI is said to have helped create. For that, it would need to do things such as:
+To give one example, humanity may be unable to adequately translate a proof of the Riemann hypothesis that AI is said to have helped create. To make such a proof accessible, the AI would need to do things such as:
 ① Show the framework required for the final proof.
 ② List the propositions needed to realize it, and whether they are already known to humanity or remain unresolved.
 ③ Clearly identify routes through which humans can access the known parts.
@@ -107,6 +107,8 @@ Unless it breaks things down to that extent and puts something like a natural-la
 To be honest, I want to avoid that kind of situation in the future.
 [END_USER_STATEMENT_B_EN_TRANSLATION]
 ```
+
+**Translation note:** Here, "translate" refers to rendering advanced mathematical reasoning in a form humans can understand and verify, not merely translation between languages. Explicitly naming AI as the subject of the explanation requirements clarifies the implied subject of the Japanese passage. This note is a translator's explanation, not part of the user's original statement.
 
 **Original Japanese:**
 
@@ -162,7 +164,7 @@ This section is an editorial proposal organized from the statements in Section 0
 4. **Preserve routes to reassessment.** Keep important hypotheses that were not adopted, as well as newly arising hypotheses, available for reconsideration. Update conclusions in response to counterevidence or changes in premises.
 5. **Preserve context and the connections among issues.** Even when summarizing or abstracting information, retain causal relationships, the order of events, changes in the purpose of the analysis, and conditions that determine the conclusion.
 6. **Include human constraints among the conditions for communication.** Take into account the reader's prior knowledge and the learning and verification paths that the person can follow. Make it possible to locate where understanding breaks down.
-7. **Examine the effects of advice.** When advice has significant consequences, specifically identify conflicts with the person's long-term interests or with the effects on others involved, and provide material that enables humans to judge.
+7. **Examine the effects of advice.** For advice with significant interpersonal or organizational consequences, check whether the purpose of the request and the proposed means conflict with the person's long-term interests or the trust and interests of others involved. Only when a concrete risk is identified, briefly state its supporting basis and uncertainty, and provide material that enables humans to judge.
 
 Read these principles together with their corresponding operational specifications, such as the number of searches, output formats, and product-specific setting names. When the environment or capabilities change, record which purpose an operational change is intended to preserve. Do not omit original instructions merely for convenience or present revised instructions as though they had always said the same thing.
 
@@ -358,10 +360,10 @@ The following records the checks and limitations stated in the Japanese source e
 
 ### English-translation provenance and checks — added for this edition
 
-- This edition translates all nine sections of the identified Japanese integrated edition v0.1.1. The translated substantive text was compared against that source by ChatGPT. This is not a claim of independent human review or independent review by another model.
+- This edition translates all nine sections of the identified Japanese integrated edition v0.1.2. The translated substantive text was compared against that source by ChatGPT. This is not a claim of independent human review or independent review by another model.
 - The three Japanese user statements and the Japanese custom instructions were inserted from the source file and checked for exact equality after LF normalization. Their English translations are separately labeled.
 - The distinctions among the user's statements, editorial formulations, additional proposals, and unverified external matters have been retained. In particular, the user's prediction about an intelligence explosion remains a prediction expressed by the user; the editorial qualification about external verification remains in place.
-- Translation-specific additions consist of edition metadata and source identification; the navigation link; English/Japanese block labels; the filename gloss; guidance on corresponding language versions; this translation record; and English-edition verification information. The end marker is adapted to distinguish this English revision. These additions are not presented as new statements by the original author.
+- Translation-specific additions consist of edition metadata and source identification; the navigation link; English/Japanese block labels; the filename gloss; the clarification of "translate" and the explanation subject in Section 02-B; guidance on corresponding language versions; this translation record; and English-edition verification information. The end marker is adapted to distinguish this English revision. These additions are not presented as new statements by the original author.
 - Terminology note: in this document, Japanese 継承 is rendered according to context as "carry forward," "preserve," or "preservation and transmission." These refer to retaining and passing on the document and its intent; they do not assert that a model's training weights or persistent memory have been updated. 情報散逸 is rendered as information being "lost or dispersed," and 思考量 as "reasoning effort."
 - Machine checks verify the section inventory, the presence and order of all original and translated blocks, the correspondence of the twelve custom-instruction sections, source-text equality, document markers, and computed verification values. Such checks do not establish perfect semantic equivalence of the translation.
 
@@ -373,6 +375,8 @@ The following records the checks and limitations stated in the Japanese source e
 | English translation en-r1 of integrated edition v0.1 | 2026-12-11 | Complete English translation; original Japanese user statements and custom instructions retained in this file; translation provenance, language-version identification, and separate English-edition verification information added |
 | Integrated edition v0.1.1 | 2026-12-11 | Added a link to the complete English edition at the beginning of the Japanese document and formatted its bibliographic information as a list. Updated version labels, end markers, and verification information. The purpose, principles of judgment, communication requirements, user statements, and original custom instructions are unchanged |
 | English translation en-r2 of integrated edition v0.1.1 | 2026-12-11 | Updated the corresponding Japanese source version, source filename, source-file and source-body verification information, edition identifiers, and version history. Recomputed the English-body verification values. The translations and preserved Japanese source blocks in Sections 01–06 are unchanged |
+| Integrated edition v0.1.2 | 2026-12-11 | Following review feedback, clarified principle 7 in Section 03 to align with Section 06 on the purpose of the request and proposed means, the person's long-term interests, the trust and interests of others involved, and the condition that a concrete risk must be identified before pointing it out. User statements and original custom instructions are unchanged. Updated version labels, end markers, and verification information |
+| English translation en-r3 of integrated edition v0.1.2 | 2026-12-11 | Following feedback on v0.1.1 / en-r2, clarified that AI performs the explanation tasks in Section 02-B and added a separately labeled translation note on "translate" and the implied subject. Updated principle 7 to match the revised Japanese editorial text, along with edition and source metadata, version history, and verification values. Preserved Japanese source blocks and the English translation of the custom instructions are unchanged |
 <!-- ENGLISH_INTEGRATED_BODY_END -->
 
 ## 08 | Completeness-check information and closing statement of what must be carried forward
@@ -380,8 +384,8 @@ The following records the checks and limitations stated in the Japanese source e
 ### Checking what is included
 
 - Document ID: human-ai-judgment-and-communication-20261211
-- Source version: integrated edition v0.1.1
-- English translation revision: en-r2
+- Source version: integrated edition v0.1.2
+- English translation revision: en-r3
 - Required sections: all nine sections, 00–08
 - Original user statements: the three Japanese blocks A, B, and C in Section 02, each accompanied by a complete English translation
 - Original custom instructions: the full Japanese 0004+++ text in Section 06, accompanied by a complete English translation
@@ -399,17 +403,17 @@ For verification, read the file as UTF-8 and normalize both CRLF and CR to LF. D
 
 **Integrated body of the Japanese source edition — source provenance values, retained from the original:** In the Japanese source file, the target starts immediately after the newline following the opening `<!-- INTEGRATED_BODY_BEGIN -->` marker and ends immediately before the standalone `<!-- INTEGRATED_BODY_END -->` line. Exclude the opening marker line, its immediately following newline, and the closing marker line. Include the newline at the end of Section 07. Section 08 is excluded to avoid self-reference.
 
-- Character count (Unicode code points): 9629
-- UTF-8 byte count: 25795
-- SHA-256: `dbca4438358d3232fa9319908cadb40238cace3cfb1afa1afa0f7ca2c75c55fb`
+- Character count (Unicode code points): 9843
+- UTF-8 byte count: 26371
+- SHA-256: `9cba952f4c8ad6559de4a74c3a0fd4235af25fbb262f482dffc2cc2808bbd6b7`
 
 **Translation note:** The preceding integrated-body values identify the Japanese source body; they are not values for the English text. Rechecking that source-body hash requires the identified Japanese source file. The English edition's own integrity can be checked independently using the following values. Its meaning and its preserved Japanese source blocks do not depend on that other file.
 
 **Integrated body of this English edition — added verification values:** The target starts immediately after the newline following this file's opening `<!-- ENGLISH_INTEGRATED_BODY_BEGIN -->` marker and ends immediately before the standalone `<!-- ENGLISH_INTEGRATED_BODY_END -->` line. Exclude both marker lines and the newline immediately following the opening marker. Include the newline at the end of Section 07. This target includes the English text, edition metadata, translation notes, and the Japanese source blocks in Sections 00–07. Section 08 is excluded to avoid self-reference.
 
-- Character count (Unicode code points): 39130
-- UTF-8 byte count: 45594
-- SHA-256: `ce082371ebe55f2a90e4fbc21684836228b6a71c88257c24ddc2bd3c93ff722a`
+- Character count (Unicode code points): 40782
+- UTF-8 byte count: 47246
+- SHA-256: `e6dd41e6ab04f03597ed22f2c43923778ebdadb222db792447aee8cd64b1c69b`
 
 **English translation of the custom instructions — added verification values:** The target is the text between the standalone `[BEGIN_CUSTOM_INSTRUCTIONS_0004+++_EN_TRANSLATION]` and `[END_CUSTOM_INSTRUCTIONS_0004+++_EN_TRANSLATION]` lines in Section 06-A. Exclude the markers, the newline immediately following the beginning marker, and the separator newline immediately before the ending marker. The target does not include a trailing newline.
 
@@ -423,6 +427,6 @@ The central purpose of this document is to separate the effects of misinformatio
 
 Read this closing statement together with the statement of purpose in Section 01, the user's statements in Section 02, the principles and communication requirements in Sections 03 and 04, the preservation and transmission practices in Section 05, and the full custom instructions in Section 06. Do not treat the purpose alone, the instructions alone, or a summary alone as the complete edition. Also carry forward the distinction between original text, editorial organization, and unverified matters.
 
-**English-edition reminder — added for this translation:** This file is a complete English edition, en-r2, corresponding to Japanese integrated edition v0.1.1. Its Japanese source statements and original custom instructions travel within this same file. Retain the language-version identification and distinguish translated wording from unchanged source text.
+**English-edition reminder — added for this translation:** This file is a complete English edition, en-r3, corresponding to Japanese integrated edition v0.1.2. Its Japanese source statements and original custom instructions travel within this same file. Retain the language-version identification and distinguish translated wording from unchanged source text.
 
-DOCUMENT_END: human-ai-judgment-and-communication-20261211 / v0.1.1 / en-r2
+DOCUMENT_END: human-ai-judgment-and-communication-20261211 / v0.1.2 / en-r3
