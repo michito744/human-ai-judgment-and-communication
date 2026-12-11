@@ -4,15 +4,15 @@
 What one human asks of AI: the quality of conclusions and the conditions needed to connect them to human understanding
 
 Document ID: human-ai-judgment-and-communication-20261211  
-Version: Integrated edition v0.1 / initial draft (for review and revision)  
+Version: Integrated edition v0.1.1 (for review and revision)  
 Source creation date: December 11, 2026 (JST)  
 Original author and originator of the questions: the user in this conversation  
 Structure and editorial assistance: ChatGPT  
 Format: UTF-8 Markdown, single file
 
-**English-edition information — added for this translation:** This is a complete English translation of the Japanese integrated edition v0.1, with the original Japanese user statements and custom instructions retained inside the same file. English translation revision: **en-r1**. Translation date: **December 11, 2026 (JST)**. Translation and comparison with the source: **ChatGPT**. The English text is a translation; the Japanese source blocks are preserved verbatim. Translation notes, source-identification details, and English-edition verification values are explicitly identified as additions or adaptations. The source document's substantive proposals have not been revised as part of translating it.
+**English-edition information — added for this translation:** This is a complete English translation of the Japanese integrated edition v0.1.1, with the original Japanese user statements and custom instructions retained inside the same file. English translation revision: **en-r2**. Translation date: **December 11, 2026 (JST)**. Translation and comparison with the source: **ChatGPT**. The English text is a translation; the Japanese source blocks are preserved verbatim. Translation notes, source-identification details, and English-edition verification values are explicitly identified as additions or adaptations. The source document's substantive proposals have not been revised as part of translating it.
 
-Japanese source used: `AIへ継承する判断と知識伝達の設計モデル_統合版_v0.1.md`, the file created in the originating conversation. Source-file SHA-256: `244b5d69ed45479cda0111d79d29f7f08ee87b8808aba835b1908e437f671af7`. This identifies the source snapshot used for this translation; it does not establish that subsequent edits to a remote repository are included.
+Japanese source used: `README.md`, Japanese integrated edition v0.1.1, prepared alongside this English update. Source-file SHA-256: `b329caedb667fdaa7c0b06c7a365874322639c2599a456aed2ae375fa2848de8`. This identifies the source snapshot used for this translation; it does not establish that subsequent edits to a remote repository are included.
 
 [日本語版 / Japanese edition](README.md) — a navigation link for repository readers. This English edition contains all nine sections and does not require another file to be understood.
 
@@ -26,7 +26,7 @@ This document presents one example of a model of judgment and knowledge communic
 
 **The central purpose to carry forward:** Separate the effects of misinformation, loss or dispersal of information, and flaws in reasoning from the best conclusion that can be reached with what is currently available. At the same time, even if the capability gap between AI and humans becomes large, account for human constraints—including the body, time, memory, and learning paths—and connect that conclusion to a point from which humans can understand it, verify it, and exercise judgment.
 
-The complete edition consists of the following nine sections. For this English edition, the final marker is `DOCUMENT_END: human-ai-judgment-and-communication-20261211 / v0.1 / en-r1`. **Translation note:** the Japanese source's final marker is `DOCUMENT_END: human-ai-judgment-and-communication-20261211 / v0.1`; the English revision suffix distinguishes the two editions.
+The complete edition consists of the following nine sections. For this English edition, the final marker is `DOCUMENT_END: human-ai-judgment-and-communication-20261211 / v0.1.1 / en-r2`. **Translation note:** the Japanese source's final marker is `DOCUMENT_END: human-ai-judgment-and-communication-20261211 / v0.1.1`; the English revision suffix distinguishes the two editions.
 
 | Section | Contents |
 | --- | --- |
@@ -358,7 +358,7 @@ The following records the checks and limitations stated in the Japanese source e
 
 ### English-translation provenance and checks — added for this edition
 
-- This edition translates all nine sections of the identified Japanese integrated edition v0.1. The translated substantive text was compared against that source by ChatGPT. This is not a claim of independent human review or independent review by another model.
+- This edition translates all nine sections of the identified Japanese integrated edition v0.1.1. The translated substantive text was compared against that source by ChatGPT. This is not a claim of independent human review or independent review by another model.
 - The three Japanese user statements and the Japanese custom instructions were inserted from the source file and checked for exact equality after LF normalization. Their English translations are separately labeled.
 - The distinctions among the user's statements, editorial formulations, additional proposals, and unverified external matters have been retained. In particular, the user's prediction about an intelligence explosion remains a prediction expressed by the user; the editorial qualification about external verification remains in place.
 - Translation-specific additions consist of edition metadata and source identification; the navigation link; English/Japanese block labels; the filename gloss; guidance on corresponding language versions; this translation record; and English-edition verification information. The end marker is adapted to distinguish this English revision. These additions are not presented as new statements by the original author.
@@ -371,6 +371,8 @@ The following records the checks and limitations stated in the Japanese source e
 | --- | --- | --- |
 | Integrated edition v0.1 | 2026-12-11 | Initial draft integrating the statement of purpose, original user statements, principles of judgment, communication requirements, preservation and transmission practices, complete custom instructions 0004+++, provenance, and verification information into one file |
 | English translation en-r1 of integrated edition v0.1 | 2026-12-11 | Complete English translation; original Japanese user statements and custom instructions retained in this file; translation provenance, language-version identification, and separate English-edition verification information added |
+| Integrated edition v0.1.1 | 2026-12-11 | Added a link to the complete English edition at the beginning of the Japanese document and formatted its bibliographic information as a list. Updated version labels, end markers, and verification information. The purpose, principles of judgment, communication requirements, user statements, and original custom instructions are unchanged |
+| English translation en-r2 of integrated edition v0.1.1 | 2026-12-11 | Updated the corresponding Japanese source version, source filename, source-file and source-body verification information, edition identifiers, and version history. Recomputed the English-body verification values. The translations and preserved Japanese source blocks in Sections 01–06 are unchanged |
 <!-- ENGLISH_INTEGRATED_BODY_END -->
 
 ## 08 | Completeness-check information and closing statement of what must be carried forward
@@ -378,8 +380,8 @@ The following records the checks and limitations stated in the Japanese source e
 ### Checking what is included
 
 - Document ID: human-ai-judgment-and-communication-20261211
-- Source version: integrated edition v0.1
-- English translation revision: en-r1
+- Source version: integrated edition v0.1.1
+- English translation revision: en-r2
 - Required sections: all nine sections, 00–08
 - Original user statements: the three Japanese blocks A, B, and C in Section 02, each accompanied by a complete English translation
 - Original custom instructions: the full Japanese 0004+++ text in Section 06, accompanied by a complete English translation
@@ -397,17 +399,17 @@ For verification, read the file as UTF-8 and normalize both CRLF and CR to LF. D
 
 **Integrated body of the Japanese source edition — source provenance values, retained from the original:** In the Japanese source file, the target starts immediately after the newline following the opening `<!-- INTEGRATED_BODY_BEGIN -->` marker and ends immediately before the standalone `<!-- INTEGRATED_BODY_END -->` line. Exclude the opening marker line, its immediately following newline, and the closing marker line. Include the newline at the end of Section 07. Section 08 is excluded to avoid self-reference.
 
-- Character count (Unicode code points): 9458
-- UTF-8 byte count: 25464
-- SHA-256: `0d890ac5619b811d195078cec76b1133d3cbe6032bed2c2c9fcbfba7b46ea291`
+- Character count (Unicode code points): 9629
+- UTF-8 byte count: 25795
+- SHA-256: `dbca4438358d3232fa9319908cadb40238cace3cfb1afa1afa0f7ca2c75c55fb`
 
 **Translation note:** The preceding integrated-body values identify the Japanese source body; they are not values for the English text. Rechecking that source-body hash requires the identified Japanese source file. The English edition's own integrity can be checked independently using the following values. Its meaning and its preserved Japanese source blocks do not depend on that other file.
 
 **Integrated body of this English edition — added verification values:** The target starts immediately after the newline following this file's opening `<!-- ENGLISH_INTEGRATED_BODY_BEGIN -->` marker and ends immediately before the standalone `<!-- ENGLISH_INTEGRATED_BODY_END -->` line. Exclude both marker lines and the newline immediately following the opening marker. Include the newline at the end of Section 07. This target includes the English text, edition metadata, translation notes, and the Japanese source blocks in Sections 00–07. Section 08 is excluded to avoid self-reference.
 
-- Character count (Unicode code points): 38377
-- UTF-8 byte count: 44881
-- SHA-256: `1e18d33b57f792b709824c62449b441e66a44f3cefb92c36a5e2a250d486b3b8`
+- Character count (Unicode code points): 39130
+- UTF-8 byte count: 45594
+- SHA-256: `ce082371ebe55f2a90e4fbc21684836228b6a71c88257c24ddc2bd3c93ff722a`
 
 **English translation of the custom instructions — added verification values:** The target is the text between the standalone `[BEGIN_CUSTOM_INSTRUCTIONS_0004+++_EN_TRANSLATION]` and `[END_CUSTOM_INSTRUCTIONS_0004+++_EN_TRANSLATION]` lines in Section 06-A. Exclude the markers, the newline immediately following the beginning marker, and the separator newline immediately before the ending marker. The target does not include a trailing newline.
 
@@ -421,6 +423,6 @@ The central purpose of this document is to separate the effects of misinformatio
 
 Read this closing statement together with the statement of purpose in Section 01, the user's statements in Section 02, the principles and communication requirements in Sections 03 and 04, the preservation and transmission practices in Section 05, and the full custom instructions in Section 06. Do not treat the purpose alone, the instructions alone, or a summary alone as the complete edition. Also carry forward the distinction between original text, editorial organization, and unverified matters.
 
-**English-edition reminder — added for this translation:** This file is a complete English edition, en-r1, corresponding to Japanese integrated edition v0.1. Its Japanese source statements and original custom instructions travel within this same file. Retain the language-version identification and distinguish translated wording from unchanged source text.
+**English-edition reminder — added for this translation:** This file is a complete English edition, en-r2, corresponding to Japanese integrated edition v0.1.1. Its Japanese source statements and original custom instructions travel within this same file. Retain the language-version identification and distinguish translated wording from unchanged source text.
 
-DOCUMENT_END: human-ai-judgment-and-communication-20261211 / v0.1 / en-r1
+DOCUMENT_END: human-ai-judgment-and-communication-20261211 / v0.1.1 / en-r2
