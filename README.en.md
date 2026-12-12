@@ -4,15 +4,17 @@
 What one human asks of AI: the quality of conclusions and the conditions needed to connect them to human understanding
 
 Document ID: human-ai-judgment-and-communication-20261211  
-Version: Integrated edition v0.1.2 (for review and revision)  
+Version: Integrated edition v0.2.0 (for review and revision)  
 Source creation date: December 11, 2026 (JST)  
+Revision date: December 12, 2026 (JST)  
 Original author and originator of the questions: the user in this conversation  
 Structure and editorial assistance: ChatGPT  
+Proposal, heading, and interpretation for Section 02-D: Claude  
 Format: UTF-8 Markdown, single file
 
-**English-edition information — added for this translation:** This is a complete English translation of the Japanese integrated edition v0.1.2, with the original Japanese user statements and custom instructions retained inside the same file. English translation revision: **en-r3**. Translation date: **December 11, 2026 (JST)**. Translation and comparison with the source: **ChatGPT**. The English text is a translation; the Japanese source blocks are preserved verbatim. Translation notes, source-identification details, and English-edition verification values are explicitly identified as additions or adaptations. The source document's substantive proposals have not been revised as part of translating it.
+**English-edition information — added for this translation:** This is a complete English translation of the Japanese integrated edition v0.2.0, with the original Japanese user statements and custom instructions retained inside the same file. English translation revision: **en-r4**. First translated on **December 11, 2026 (JST)** and revised on **December 12, 2026 (JST)**. Translation and comparison with the source: **ChatGPT**. The English text is a translation; the Japanese source blocks are preserved verbatim. Translation notes, source-identification details, and English-edition verification values are explicitly identified as additions or adaptations. The source document's substantive proposals have not been revised as part of translating it.
 
-Japanese source used: `README.md`, Japanese integrated edition v0.1.2, prepared alongside this English update. Source-file SHA-256: `cef33935869ee9a756a2b31e58a163ccfb1262f0fb8e938583d1da217f10592e`. This identifies the source snapshot used for this translation; it does not establish that subsequent edits to a remote repository are included.
+Japanese source used: `README.md`, Japanese integrated edition v0.2.0, prepared alongside this English update. Source-file SHA-256: `8b95661dc8c8e2784a4472c66d176b60ccbd63bc4e4fe3d287179e22b4a95524`. This identifies the source snapshot used for this translation; it does not establish that subsequent edits to a remote repository are included.
 
 [日本語版 / Japanese edition](README.md) — a navigation link for repository readers. This English edition contains all nine sections and does not require another file to be understood.
 
@@ -26,13 +28,13 @@ This document presents one example of a model of judgment and knowledge communic
 
 **The central purpose to carry forward:** Separate the effects of misinformation, loss or dispersal of information, and flaws in reasoning from the best conclusion that can be reached with what is currently available. At the same time, even if the capability gap between AI and humans becomes large, account for human constraints—including the body, time, memory, and learning paths—and connect that conclusion to a point from which humans can understand it, verify it, and exercise judgment.
 
-The complete edition consists of the following nine sections. For this English edition, the final marker is `DOCUMENT_END: human-ai-judgment-and-communication-20261211 / v0.1.2 / en-r3`. **Translation note:** the Japanese source's final marker is `DOCUMENT_END: human-ai-judgment-and-communication-20261211 / v0.1.2`; the English revision suffix distinguishes the two editions.
+The complete edition consists of the following nine sections. For this English edition, the final marker is `DOCUMENT_END: human-ai-judgment-and-communication-20261211 / v0.2.0 / en-r4`. **Translation note:** the Japanese source's final marker is `DOCUMENT_END: human-ai-judgment-and-communication-20261211 / v0.2.0`; the English revision suffix distinguishes the two editions.
 
 | Section | Contents |
 | --- | --- |
 | 00 | How to read the document, its central purpose, and overall structure |
 | 01 | A statement of purpose to preserve for the future |
-| 02 | The user's original statements about the purpose and conditions of preservation and transmission, with complete English translations |
+| 02 | The user's original statements A–D about the purpose and conditions of preservation and transmission, and Claude's interpretation in Section 02-D, with complete English translations |
 | 03 | Principles of judgment organized from the conversation and the original instructions |
 | 04 | Communication requirements for connecting advanced conclusions to human understanding |
 | 05 | Practices for preservation, transmission, quotation, and revision that reduce omissions |
@@ -56,11 +58,14 @@ AI is asked to pursue the best conclusions its capabilities can reach. It is the
 
 Even when complete understanding is difficult, clarify what has been understood, what can be independently verified, what depends on other people or verification methods, and what remains unverified. Distinguish a human being convinced from the correctness of a conclusion having been verified.
 
+**Connecting with those who inherit knowledge (an editorial addition by ChatGPT based on Section 02-D)**  
+One way to connect knowledge to human understanding is to enable others, including future generations, to learn what someone has established, revisit the evidence when needed, and take the work further.
+
 This purpose can be preserved as a requirement for situations involving a widening capability gap without establishing when an intelligence explosion will occur. The author's own outlook on the future and sense of urgency are preserved as stated in Section 02.
 
 ## 02 | The user's original statements about the purpose and conditions of preservation and transmission
 
-The following statements were made by the user who requested this document. The block-boundary lines and Markdown fences were added during editing. The original Japanese text has not been abridged or paraphrased.
+In A–D below, the Japanese text enclosed by the user-statement markers records the words of the user who requested this document. The block-boundary lines and Markdown fences were added during editing. The original Japanese text has not been abridged or paraphrased.
 
 **Translation note:** Each statement appears first in a complete English translation, followed by its unchanged Japanese source. The English blocks are labeled as translations and must not be represented as the user's verbatim English words. The Japanese blocks preserve the source wording for comparison within this file.
 
@@ -154,6 +159,40 @@ Note: I predict that splitting it into multiple files will almost certainly resu
 
 Editorial distinction: The statements above record the user's intentions, expectations, and concerns. The timing of an intelligence explosion, the validity of the particular proof mentioned or AI's involvement in it, and the probability of omissions caused by splitting files were not externally verified when this document was created. Carry these statements forward as the context that gave rise to the communication requirements and preservation policy, rather than treating them as verified external facts.
 
+### 02-D | Passing knowledge on and the role of those who go further
+
+**English translation of the user's statement**
+
+```text
+[BEGIN_USER_STATEMENT_D_EN_TRANSLATION]
+No one has ever invented and done everything on their own.
+When we're young, we learn what those who came before us discovered and acquire skills. Then those with capacity to spare break new ground, moving forward while staying connected to the past.
+[END_USER_STATEMENT_D_EN_TRANSLATION]
+```
+
+**Original Japanese**
+
+```text
+[BEGIN_USER_STATEMENT_D]
+どんな人間も、単独で全てを発明・実行したわけじゃない。
+若いうちに自分より過去時点に辿り着いた知見を学習し、技術を習得する。そして、能力に余裕がある物がその先を新たに開拓して過去と接続を保ちながら先に進んでいる。
+[END_USER_STATEMENT_D]
+```
+
+**Claude's interpretation (English translation by ChatGPT)**
+
+> By sharing the work and passing what we know from one generation to the next, we can acquire even advanced knowledge without any one person having to do it all. AI with capacity to spare is expected to break new ground while staying connected to humans.
+
+**Claude's interpretation (original Japanese from the proposal supplied by the user)**
+
+> 編集上の整理（Claude）：高度な知識も、一人がすべてを担う必要はなく、分担と世代を越えた継承で受け取れる。能力に余裕のあるAIには、先を開拓するとともに、人間との接続を保つことが求められる。
+
+**Editorial note on wording and interpretation by ChatGPT**  
+The phrase 「能力に余裕がある物」 retains the spelling supplied by the user. Whether 「物」 should be changed to 「者」 remains unconfirmed. The user describes how people build on the knowledge of those who came before them. Extending this account to what AI is expected to do is Claude's interpretation of the conversation.
+
+**Translation note by ChatGPT**  
+The wording “those with capacity to spare” avoids assuming that the author meant 「者」 (“person”) when writing 「物」 (often “thing”). The reference to AI appears in Claude's interpretation.
+
 ## 03 | Principles of judgment to share
 
 This section is an editorial proposal organized from the statements in Section 02 and the custom instructions in Section 06. It does not replace the original texts.
@@ -186,6 +225,9 @@ Determine the amount of explanation by what is needed to establish those connect
 
 **Additional proposal from the AI assisting with editing: make the causes of breakdowns in understanding verifiable as well.** Provide material that allows readers to distinguish insufficient human prerequisite knowledge, missing explanations or connections, mismatches in terminology or premises, and errors in the AI's conclusion or proof. Do not conclusively assign the cause to any one of these solely because a human cannot understand.
 
+**An example of passing verification work on to others (an editorial addition by ChatGPT based on Section 02-D)**  
+Consider how principle 6 in Section 03 applies when several people or generations share the work of verification. Suppose one person proves a lemma and another uses it in the final proof. When explaining the proof, the AI should present the proof of the lemma separately from the check that its assumptions hold where it is applied. If that check is still pending, the AI should identify the step and the conditions that need to be checked. A later reviewer can resume verification there.
+
 For example, three points to check after applying these requirements are:
 
 - Can the reader identify the connection between their own knowledge and the new claim?
@@ -203,6 +245,9 @@ Whether these aims can actually be achieved must be checked for each application
 5. **Distinguish original text from editing when revising.** Do not rewrite the preserved original texts in Sections 02 and 06 without a basis for correction. Identify the nature and reasons for interpretations, additions, critiques, and changes made for a particular application environment. Keep the change history in the same file.
 6. **Keep new editions readable on their own.** Do not remove the original texts or purposes preserved here in a way that leaves readers dependent on an earlier edition or a separate attachment. If an original text needs correction or an edition must be replaced, record what changed and why within the same file.
 7. **Retain the markers and verification information.** Pass on the structural inventory in Section 00, the verification information in Section 08, and the final end marker together. In a revised edition, update the verification information to match the new content; do not reuse old values as though they had been verified for the revision.
+
+**Editorial note by ChatGPT on preserving Section 02-D**  
+Even when people share the work of learning or verification, keep this document together as a single file. Preserve the user's statement, Claude's interpretation, and ChatGPT's additions together, clearly attributing each contribution.
 
 These measures are designed to reduce omissions and make them detectable. They do not technically prevent arbitrary third parties from extracting or altering portions, nor do they guarantee that future AIs will read, remember, or adopt the contents in training. If the verification values themselves are also changed, this file alone cannot establish the authenticity of the original.
 
@@ -344,26 +389,29 @@ SearchLogは実績のみを書く。形式は primary=本文確認して採用�
 
 ### Provenance and editorial scope
 
-- The input materials are the attached text reproduced in full in Section 06 and the user's statements in the originating conversation. The user's explanation of the purpose and request for a single file are reproduced in full in Section 02.
+- The input materials for the initial draft were the attached text reproduced in full in Section 06 and the user's statements in the originating conversation. The user's explanation of the purpose and request for a single file are reproduced in full in Section 02.
 - ChatGPT organized and edited the formulations in Sections 01, 03, and 04 and the structure, preservation and transmission practices, and verification arrangements in Sections 00, 05, 07, and 08, based on the conversation. Do not confuse them with direct quotations from the user.
+- Section 02-D draws on a proposed addition in a response from Claude supplied by the user. Claude, identified by the user as “Sonnet 5.5 高” (“Sonnet 5.5, High”), proposed including the statement, suggested the heading, and supplied the editorial interpretation. The user's words and Claude's interpretation appear separately.
+- ChatGPT integrated the proposal into both language editions and prepared the note on wording, the additions in Sections 01, 04, 05, and 08, the English translation, the revision history, and the verification information. The principles in Section 03 and the five requirements in Section 04 drawn from Section 02-B have been retained.
 - The original author did not specify a public name, so this draft does not include a personal name.
-- This is an initial draft for review and revision. It does not mean that the user has individually approved every editorial addition.
+- This is an updated version of the initial draft for review and revision. It does not mean that the user has individually approved every editorial addition.
 
 ### What was checked and what remains unverified
 
 The following records the checks and limitations stated in the Japanese source edition:
 
 - The attached text was read, and at file generation the text included in Section 06 was compared with the source text after normalizing its line endings to LF and found to match.
-- At file generation, all nine sections, the three original user-statement blocks, the boundaries of the original custom instructions, the final marker, and the body's verification value were checked.
+- At file generation, all nine sections, the four original user-statement blocks, the boundaries of the original custom instructions, the final marker, and the body's verification value were checked.
+- The user's statement and Claude's interpretation in Section 02-D were checked against the proposal supplied by the user. The full conversation with Claude was not consulted. Verification of the source of the statement is limited to the material supplied.
 - No new external verification was performed concerning the effectiveness of the original instructions, future AI capabilities or behavior, or the validity of a particular mathematical proof. This document records purposes and design requirements; it is not a research report empirically demonstrating effectiveness.
 - External behavioral-specification documents referenced earlier in the conversation are not required materials for reading this document's purpose or original texts.
 
 ### English-translation provenance and checks — added for this edition
 
-- This edition translates all nine sections of the identified Japanese integrated edition v0.1.2. The translated substantive text was compared against that source by ChatGPT. This is not a claim of independent human review or independent review by another model.
-- The three Japanese user statements and the Japanese custom instructions were inserted from the source file and checked for exact equality after LF normalization. Their English translations are separately labeled.
+- This edition translates all nine sections of the identified Japanese integrated edition v0.2.0. The translated substantive text was compared against that source by ChatGPT. This is not a claim of independent human review or independent review by another model.
+- The four Japanese user statements, Claude's Japanese interpretation, and the Japanese custom instructions were inserted from the source file and checked for exact equality after LF normalization. Their English translations are separately labeled.
 - The distinctions among the user's statements, editorial formulations, additional proposals, and unverified external matters have been retained. In particular, the user's prediction about an intelligence explosion remains a prediction expressed by the user; the editorial qualification about external verification remains in place.
-- Translation-specific additions consist of edition metadata and source identification; the navigation link; English/Japanese block labels; the filename gloss; the clarification of "translate" and the explanation subject in Section 02-B; guidance on corresponding language versions; this translation record; and English-edition verification information. The end marker is adapted to distinguish this English revision. These additions are not presented as new statements by the original author.
+- Translation-specific additions consist of edition metadata and source identification; the navigation link; English/Japanese block labels; the filename gloss; the clarification of "translate" and the explanation subject in Section 02-B; the translation note on “those with capacity to spare” in Section 02-D; guidance on corresponding language versions; this translation record; and English-edition verification information. The end marker is adapted to distinguish this English revision. These additions are not presented as new statements by the original author.
 - Terminology note: in this document, Japanese 継承 is rendered according to context as "carry forward," "preserve," or "preservation and transmission." These refer to retaining and passing on the document and its intent; they do not assert that a model's training weights or persistent memory have been updated. 情報散逸 is rendered as information being "lost or dispersed," and 思考量 as "reasoning effort."
 - Machine checks verify the section inventory, the presence and order of all original and translated blocks, the correspondence of the twelve custom-instruction sections, source-text equality, document markers, and computed verification values. Such checks do not establish perfect semantic equivalence of the translation.
 
@@ -377,6 +425,8 @@ The following records the checks and limitations stated in the Japanese source e
 | English translation en-r2 of integrated edition v0.1.1 | 2026-12-11 | Updated the corresponding Japanese source version, source filename, source-file and source-body verification information, edition identifiers, and version history. Recomputed the English-body verification values. The translations and preserved Japanese source blocks in Sections 01–06 are unchanged |
 | Integrated edition v0.1.2 | 2026-12-11 | Following review feedback, clarified principle 7 in Section 03 to align with Section 06 on the purpose of the request and proposed means, the person's long-term interests, the trust and interests of others involved, and the condition that a concrete risk must be identified before pointing it out. User statements and original custom instructions are unchanged. Updated version labels, end markers, and verification information |
 | English translation en-r3 of integrated edition v0.1.2 | 2026-12-11 | Following feedback on v0.1.1 / en-r2, clarified that AI performs the explanation tasks in Section 02-B and added a separately labeled translation note on "translate" and the implied subject. Updated principle 7 to match the revised Japanese editorial text, along with edition and source metadata, version history, and verification values. Preserved Japanese source blocks and the English translation of the custom instructions are unchanged |
+| Integrated edition v0.2.0 | 2026-12-12 | Added the user's statement D with its original spelling and identified Claude's interpretation and editorial contribution. Addressed how others and later generations can carry knowledge and verification forward in Sections 01, 04, 05, and 08. Updated the section inventory, provenance, version labels, end markers, and verification information. Statements A–C and Section 06 are unchanged |
+| English translation en-r4 of integrated edition v0.2.0 | 2026-12-12 | Translated the additions and distinguished the user's words from Claude's interpretation and ChatGPT's editorial notes. Retained the Japanese originals of statement D and Claude's interpretation, explained the rendering of “能力に余裕がある物,” and updated the source and translation verification values. Earlier translations of statements A–C and the custom instructions are unchanged |
 <!-- ENGLISH_INTEGRATED_BODY_END -->
 
 ## 08 | Completeness-check information and closing statement of what must be carried forward
@@ -384,10 +434,11 @@ The following records the checks and limitations stated in the Japanese source e
 ### Checking what is included
 
 - Document ID: human-ai-judgment-and-communication-20261211
-- Source version: integrated edition v0.1.2
-- English translation revision: en-r3
+- Source version: integrated edition v0.2.0
+- English translation revision: en-r4
 - Required sections: all nine sections, 00–08
-- Original user statements: the three Japanese blocks A, B, and C in Section 02, each accompanied by a complete English translation
+- Original user statements: the four Japanese blocks A, B, C, and D in Section 02, each accompanied by a complete English translation
+- Section 02-D presents Claude's interpretation in English and in the original Japanese separately from the user's statement and ChatGPT's notes.
 - Original custom instructions: the full Japanese 0004+++ text in Section 06, accompanied by a complete English translation
 - Headings in the original instructions, in English translation: Highest priority; Assumptions about model selection and reasoning effort; Intended uses; Normal mode; Strict mode; Evidence; Independence of reasoning and responses; Sources; Science / Law; Strict-mode output; Style and presentation; Appropriateness of advice. "Science / Law" is one heading; there are twelve in total.
 
@@ -403,17 +454,17 @@ For verification, read the file as UTF-8 and normalize both CRLF and CR to LF. D
 
 **Integrated body of the Japanese source edition — source provenance values, retained from the original:** In the Japanese source file, the target starts immediately after the newline following the opening `<!-- INTEGRATED_BODY_BEGIN -->` marker and ends immediately before the standalone `<!-- INTEGRATED_BODY_END -->` line. Exclude the opening marker line, its immediately following newline, and the closing marker line. Include the newline at the end of Section 07. Section 08 is excluded to avoid self-reference.
 
-- Character count (Unicode code points): 9843
-- UTF-8 byte count: 26371
-- SHA-256: `9cba952f4c8ad6559de4a74c3a0fd4235af25fbb262f482dffc2cc2808bbd6b7`
+- Character count (Unicode code points): 11338
+- UTF-8 byte count: 30120
+- SHA-256: `0ace68d6b6dbec04e869aab4508dbec8a7ed966c16db424cd7faf196a87f3d7f`
 
 **Translation note:** The preceding integrated-body values identify the Japanese source body; they are not values for the English text. Rechecking that source-body hash requires the identified Japanese source file. The English edition's own integrity can be checked independently using the following values. Its meaning and its preserved Japanese source blocks do not depend on that other file.
 
 **Integrated body of this English edition — added verification values:** The target starts immediately after the newline following this file's opening `<!-- ENGLISH_INTEGRATED_BODY_BEGIN -->` marker and ends immediately before the standalone `<!-- ENGLISH_INTEGRATED_BODY_END -->` line. Exclude both marker lines and the newline immediately following the opening marker. Include the newline at the end of Section 07. This target includes the English text, edition metadata, translation notes, and the Japanese source blocks in Sections 00–07. Section 08 is excluded to avoid self-reference.
 
-- Character count (Unicode code points): 40782
-- UTF-8 byte count: 47246
-- SHA-256: `e6dd41e6ab04f03597ed22f2c43923778ebdadb222db792447aee8cd64b1c69b`
+- Character count (Unicode code points): 45957
+- UTF-8 byte count: 52911
+- SHA-256: `c8ed06c412b9f2eb75d25481af9f08881e5c741af1a2567a873570ba3bc3a78a`
 
 **English translation of the custom instructions — added verification values:** The target is the text between the standalone `[BEGIN_CUSTOM_INSTRUCTIONS_0004+++_EN_TRANSLATION]` and `[END_CUSTOM_INSTRUCTIONS_0004+++_EN_TRANSLATION]` lines in Section 06-A. Exclude the markers, the newline immediately following the beginning marker, and the separator newline immediately before the ending marker. The target does not include a trailing newline.
 
@@ -425,8 +476,10 @@ For verification, read the file as UTF-8 and normalize both CRLF and CR to LF. D
 
 The central purpose of this document is to separate the effects of misinformation, loss or dispersal of information, and flaws in reasoning from the best conclusion available at the present moment, and to connect that conclusion to a point from which humans can understand, verify, and judge it, taking human constraints into account.
 
+Following Section 02-D, enable others and future generations to trace how new results relate to existing knowledge and to resume verification where questions remain open.
+
 Read this closing statement together with the statement of purpose in Section 01, the user's statements in Section 02, the principles and communication requirements in Sections 03 and 04, the preservation and transmission practices in Section 05, and the full custom instructions in Section 06. Do not treat the purpose alone, the instructions alone, or a summary alone as the complete edition. Also carry forward the distinction between original text, editorial organization, and unverified matters.
 
-**English-edition reminder — added for this translation:** This file is a complete English edition, en-r3, corresponding to Japanese integrated edition v0.1.2. Its Japanese source statements and original custom instructions travel within this same file. Retain the language-version identification and distinguish translated wording from unchanged source text.
+**English-edition reminder — added for this translation:** This file is a complete English edition, en-r4, corresponding to Japanese integrated edition v0.2.0. Its Japanese source statements and original custom instructions travel within this same file. Retain the language-version identification and distinguish translated wording from unchanged source text.
 
-DOCUMENT_END: human-ai-judgment-and-communication-20261211 / v0.1.2 / en-r3
+DOCUMENT_END: human-ai-judgment-and-communication-20261211 / v0.2.0 / en-r4
