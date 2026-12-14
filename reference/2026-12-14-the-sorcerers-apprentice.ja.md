@@ -1,5 +1,19 @@
 # コメントの意味を読み解く
 
+> **暫定参考資料（日本語）**
+>
+> 本資料は独立した対話記録です。本リポジトリの統合文書には含まれず、統合文書は本資料がなくても単独で読んで継承できます。各発言はそれぞれの話者の見解を示します。統合文書への採否は未定です。
+>
+> ChatGPT（Astra）が、本人提供のスクリーンショット8枚から、本人とChatGPT（Sol）との対話と、その中に引用された本人とClaudeとの対話を復元しました。
+>
+> **Provisional reference material (Japanese)**
+>
+> This conversation record stands on its own. It is separate from the integrated document in this repository, which can be read and passed on in full without this record. Each speaker expresses their own views. No decision has been made on incorporating this material into the integrated document.
+>
+> ChatGPT (Astra) used eight screenshots supplied by the user to reconstruct the user’s conversation with ChatGPT (Sol), including the exchange with Claude that the user quoted.
+
+---
+
 > **復元メモ**　共有画面のスクリーンショット8枚を、番号なしから (7) まで順に接続した。7か所の重複を除き、発言者を見出しで補った。第3発言の中に、本人が貼り付けたClaudeとの対話がある。引用中の話者と、引用を読んだSolの発言を区別した。比較表と工程図は文字で再現した。画面の冒頭の時刻表示は「昨日 23:32」。
 
 ## 1　本人からSolへ
